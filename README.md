@@ -11,13 +11,13 @@
 <a href="mailto:abhishekpimpalkar35@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="www.linkedin.com/in/abhishekpimpalkar">
+<a href="YOUR_LINKEDIN_URL">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://codefolio-mocha.vercel.app/">
+<a href="YOUR_PORTFOLIO_URL">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://leetcode.com/u/abhi_pimpalkar01/">
+<a href="YOUR_LEETCODE_URL">
   <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
@@ -126,20 +126,19 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abhi10pi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhi10pi&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=abhi10pi&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhi10pi&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
+<!--
+  These two images are NOT loaded live from a third-party server.
+  A GitHub Actions workflow (.github/workflows/generate-stats.yml)
+  regenerates them daily and commits them straight into this repo
+  under /generated, so they render from GitHub's own CDN and can't
+  go down because someone else's Vercel deployment got paused.
+-->
+<img width="48%" src="./generated/overview.svg"/>
+<img width="48%" src="./generated/languages.svg"/>
 
 </div>
+
+<br/>
 
 ## 📈 Contribution Graph
 
