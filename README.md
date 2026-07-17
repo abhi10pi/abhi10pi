@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhishek%20Pimpalkar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Full-Stack%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+# Hi, I'm Abhishek Pimpalkar 👋
+
+### Backend Developer&nbsp;|&nbsp;Java & Spring Boot&nbsp;|&nbsp;Full-Stack Engineer
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+backend+systems+%F0%9F%9A%80;Secure+REST+APIs+%26+JWT+Authentication+%F0%9F%94%90;Full-Stack+Engineer+%7C+Java+%2B+Spring+Boot+%2B+Next.js;Currently+exploring+System+Design+%26+Microservices" alt="Typing SVG" />
@@ -139,7 +141,7 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abhi10pi&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
+<img src="https://github-profile-trophy-winning.vercel.app/?username=abhi10pi&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
 
 </div>
 
@@ -180,4 +182,6 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+---
+
+<div align="center">💜 Thanks for stopping by — always open to connecting!</div>
