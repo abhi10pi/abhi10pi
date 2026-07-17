@@ -13,13 +13,13 @@
 <a href="mailto:abhishekpimpalkar35@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="www.linkedin.com/in/abhishekpimpalkar">
+<a href="YOUR_LINKEDIN_URL">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://codefolio-mocha.vercel.app/">
+<a href="YOUR_PORTFOLIO_URL">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://leetcode.com/u/abhi_pimpalkar01/">
+<a href="YOUR_LEETCODE_URL">
   <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
@@ -137,11 +137,18 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 <br/>
 
-## 🏆 GitHub Trophies
+## 🏆 Trophy Cabinet
 
 <div align="center">
 
-<img src="https://github-profile-trophy-winning.vercel.app/?username=abhi10pi&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
+<table>
+<tr>
+<td align="center" width="140">🥇<br/><b>200+</b><br/><sub>Day LeetCode Streak</sub></td>
+<td align="center" width="140">🏅<br/><b>Top 500</b><br/><sub>MumbaiHacks 2025</sub></td>
+<td align="center" width="140">🌟<br/><b>Super Contributor</b><br/><sub>Hacktoberfest 2025</sub></td>
+<td align="center" width="140">🤝<br/><b>Active</b><br/><sub>Open Source Contributor</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -164,16 +171,27 @@ AI-powered career platform generating personalized career resources via the Gemi
 <div align="center">
 
 <a href="mailto:abhishekpimpalkar35@gmail.com">
+
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+
 </a>
+
 <a href="YOUR_LINKEDIN_URL">
+
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
 </a>
+
 <a href="YOUR_PORTFOLIO_URL">
+
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
 </a>
+
 <a href="YOUR_LEETCODE_URL">
+
   <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
 </a>
 
 <br/><br/>
