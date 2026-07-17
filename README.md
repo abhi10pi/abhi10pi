@@ -126,15 +126,20 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 <div align="center">
 
-<!--
-  These two images are NOT loaded live from a third-party server.
-  A GitHub Actions workflow (.github/workflows/generate-stats.yml)
-  regenerates them daily and commits them straight into this repo
-  under /generated, so they render from GitHub's own CDN and can't
-  go down because someone else's Vercel deployment got paused.
--->
-<img width="48%" src="./generated/overview.svg"/>
-<img width="48%" src="./generated/languages.svg"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=abhi10pi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abhi10pi&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com?user=abhi10pi&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br/>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=abhi10pi&theme=tokyonight&no-frame=true&margin-w=10&row=1"/>
 
 </div>
 
