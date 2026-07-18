@@ -196,7 +196,7 @@ AI-powered career platform generating personalized career resources via the Gemi
 
 <br/><br/>
 
-### 💡 *"Building scalable software, one commit at a time."*
+### 💡 *"Building scalable software, one commit at a time. "*
 
 </div>
 
